@@ -1,0 +1,9 @@
+.form-box {
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+    border-radius: 15px;
+}
+input, textarea, button {
+    width: 100%;
+}
